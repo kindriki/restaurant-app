@@ -1,0 +1,8 @@
+# Содержимое .gitignore
+node_modules/
+.env
+.DS_Store
+build/
+dist/
+.react-router/
+*.log
